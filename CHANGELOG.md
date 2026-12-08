@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-08
+
 ### Changed
 
 - Cover: the official logo of PETLIBRO (with its trademark notice)
@@ -48,6 +50,7 @@ the notes of the version's GitHub Release.
 - "Test the connection" button with the list of the devices.
 - Feature names and alert messages in French or English.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-petlibro/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-petlibro/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-petlibro/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-petlibro/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-petlibro/releases/tag/v0.1.1
