@@ -84,6 +84,7 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- Logo/trademark (2026-12-08): official wordmark (Petlibro_Wordmark-Small_RGB_Black_1.svg, from the header of https://petlibro.com; the page itself answers 403 to curl, read through WebFetch, the logo file is a public asset of the site); no brand rules in https://petlibro.com/policies/terms-of-service (only a general IP clause); legal entity designlibro inc read in section 25 of those terms (footer: © 2026 PETLIBRO); cover card moved to the northeast corner. Granary and Dockstream kept as trademarks of their respective owner.
 - **Not a duplicate** (checked 2026-10-16): the Gladys core master
   (0027571e) has no PETLIBRO service (`git grep -i
 "petlibro|dockstream|granary"` empty) and PETLIBRO devices are not Matter.

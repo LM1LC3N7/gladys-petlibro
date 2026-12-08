@@ -41,3 +41,7 @@ distributed under the GNU GPL 3.0, which this Apache-2.0 project cannot take
 code from. It was read as documentation only: the endpoints, the field names
 and their meaning (models, food levels, consumables, water modes). No code,
 text or data of it is copied here; the test fixtures are made-up values.
+
+## Trademarks
+
+PETLIBRO and its logo are trademarks of designlibro inc. Granary and Dockstream are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by PETLIBRO or designlibro inc.

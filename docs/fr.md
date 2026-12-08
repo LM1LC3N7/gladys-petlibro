@@ -158,6 +158,6 @@ L'e-mail et le mot de passe sont stockés par Gladys comme secret (jamais
 renvoyés au navigateur). L'intégration envoie l'e-mail et une empreinte MD5 du
 mot de passe au serveur PETLIBRO (`api.us.petlibro.com`, celui que
 l'application utilise dans tous les pays) pour ouvrir une session, comme le
-fait l'application ; elle garde le jeton dans son dossier `/data`. PETLIBRO,
-Granary et Dockstream sont des marques de leur propriétaire ; cette
-intégration est sans lien avec PETLIBRO.
+fait l'application ; elle garde le jeton dans son dossier `/data`.
+
+PETLIBRO et son logo sont des marques de designlibro inc. Granary et Dockstream sont des marques de leur titulaire. Cette intégration est non officielle, sans lien avec PETLIBRO ni designlibro inc, et non approuvée par eux.

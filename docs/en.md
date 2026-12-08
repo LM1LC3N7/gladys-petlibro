@@ -146,5 +146,6 @@ The e-mail and password are stored by Gladys as a secret (never sent back to
 the browser). The integration sends the e-mail and an MD5 hash of the
 password to the PETLIBRO server (`api.us.petlibro.com`, the one the app uses
 in every country) to open a session, like the app does; it keeps the token in
-its `/data` folder. PETLIBRO, Granary and Dockstream are trademarks of their
-owner; this integration is not affiliated with PETLIBRO.
+its `/data` folder.
+
+PETLIBRO and its logo are trademarks of designlibro inc. Granary and Dockstream are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by PETLIBRO or designlibro inc.

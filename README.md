@@ -103,5 +103,6 @@ the multi-arch image to GHCR and publishes the GitHub Release. The
 
 ## License
 
-Apache-2.0. PETLIBRO, Granary and Dockstream are trademarks of their owner;
-this project is not affiliated with PETLIBRO.
+Apache-2.0.
+
+PETLIBRO and its logo are trademarks of designlibro inc. Granary and Dockstream are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by PETLIBRO or designlibro inc.
